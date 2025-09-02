@@ -6,6 +6,5 @@ This is a Magisk module that changes your UI sound.
 * This is my first module, and I’d appreciate it if you could help me.
 
 # Features
-* Currently, only sounds from the Pixel ROM have been used
-* Keyboard, camera, touch, and more sounds.
+* Currently, only sounds from the Pixel ROM have been used, Keyboard, camera, touch, and more sounds.
 * Soon, sounds from most ROMs will be added.
